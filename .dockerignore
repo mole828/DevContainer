@@ -1,0 +1,13 @@
+.git
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules
+vendor
+dist
+build
+coverage
+.venv
+__pycache__
+

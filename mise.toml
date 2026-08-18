@@ -1,0 +1,8 @@
+[tools]
+# T3 Code currently requires Node.js 22.16+, 23.11+, or 24.10+.
+node = "24"
+
+[tasks.info]
+description = "Show the versions of the environment's main tools"
+run = "node --version && npm --version && git --version && mise --version && t3 --version && codex --version && claude --version && opencode --version"
+
